@@ -69,7 +69,7 @@ uuid = { version = "1", features = ["v4"] }
 # Async + filesystem watch (M4 recall daemon watcher)
 async-trait = "0.1"
 notify = { version = "8", default-features = false, features = ["macos_kqueue"] }
-notify-debouncer-full = { version = "0.6", default-features = false }
+notify-debouncer-full = { version = "0.7", default-features = false }
 
 # Compression — gzipped BEIR jsonl support in stoa-bench MTEB adapter
 flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
