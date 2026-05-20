@@ -52,7 +52,7 @@ jobs:
         # Pinned to the v0.5.115 commit SHA so a tag-hijack on
         # release-plz/action cannot escalate via our CARGO_REGISTRY_TOKEN.
         # Bump alongside `pinned to v0.5.115` below when upgrading.
-        uses: release-plz/action@d89ddd5260792f5ebff817008db8f222bbdd61b4 # v0.5.115
+        uses: release-plz/action@574c1d0ed8491b294f596b7148bafd08cca6a600 # v0.5.115
         with:
           command: release
         env:
@@ -84,7 +84,7 @@ jobs:
 
       - name: Run release-plz
         # Pinned to the v0.5.115 commit SHA (same as the release job).
-        uses: release-plz/action@d89ddd5260792f5ebff817008db8f222bbdd61b4 # v0.5.115
+        uses: release-plz/action@574c1d0ed8491b294f596b7148bafd08cca6a600 # v0.5.115
         with:
           command: release-pr
         env:
